@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy – rclone configuration</title>
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; line-height: 1.6; max-width: 760px; margin: 2rem auto; padding: 0 1rem; color: #222; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.2rem; margin-top: 2rem; }
+    footer { margin-top: 3rem; font-size: 0.9rem; color: #666; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p><em>Effective date: 2026-11-30</em></p>
+
+  <p>This page describes how data is handled when rclone is configured for personal use with this project. It applies to the Google OAuth client used to connect rclone to Google Drive.</p>
+
+  <h2>1. What this project is</h2>
+  <p>rclone is a command-line tool that copies and syncs files between a local machine and cloud storage providers. This project publishes the privacy policy required for configuring rclone with a Google OAuth client.</p>
+
+  <h2>2. Data we collect</h2>
+  <p>We do not collect, receive, store, or sell any personal data. This project runs no server, no analytics, and no tracking. Nothing is sent to the project owner.</p>
+
+  <h2>3. Data handled on your machine</h2>
+  <p>When you configure rclone, it stores the following locally in its configuration file (<code>rclone.conf</code>), on the computer where you run it:</p>
+  <ul>
+    <li>the OAuth client ID and client secret you configured</li>
+    <li>the access and refresh tokens that Google issues for your account</li>
+  </ul>
+  <p>These values never leave your machine except when rclone talks directly to Google's APIs to access your files. Protect <code>rclone.conf</code> as you would any password.</p>
+
+  <h2>4. Google user data</h2>
+  <p>rclone requests access only to the Google Drive scopes you choose. It uses that access solely to perform the copy, sync, or listing operations you run. rclone's use of Google user data follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements. Data is not transferred to third parties, used for advertising, or used to train models.</p>
+
+  <h2>5. Third parties</h2>
+  <p>The only third party involved is Google, through its APIs. Refer to Google's privacy policy for how Google handles your account data.</p>
+
+  <h2>6. Retention and deletion</h2>
+  <p>Data stays on your machine until you delete it. To revoke rclone's access, remove the configured remote with <code>rclone config</code> and revoke access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+
+  <h2>7. Changes</h2>
+  <p>This policy may be updated. The effective date above shows the latest version.</p>
+
+  <h2>8. Contact</h2>
+  <p>Questions about this policy: open an issue at <a href="https://github.com/silvacm/rclone-privacy/issues">github.com/silvacm/rclone-privacy/issues</a>.</p>
+
+  <footer>Last updated 2026-11-30.</footer>
+</body>
+</html>
